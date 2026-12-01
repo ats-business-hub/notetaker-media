@@ -1,0 +1,27 @@
+BGM used for the Phase 1 sample
+
+Title: Nova Serenade (nova-serenade)
+Artist / composer: John Bartmann
+Album (Wikimedia / file metadata): Picnic On The Seine (Euro Vacation Sounds) / Soundtrack Music
+Duration: 2 min 21.35 s
+Source page: https://commons.wikimedia.org/wiki/File:John_Bartmann_-_Nova_Serenade.ogg
+Direct file: https://upload.wikimedia.org/wikipedia/commons/8/88/John_Bartmann_-_Nova_Serenade.ogg
+Also credited on Wikimedia as coming from:
+  https://freemusicarchive.org/music/John_Bartmann/picnic-on-the-seine-euro-vacation-sounds/nova-serenade
+  Artist page: https://freemusicarchive.org/music/John_Bartmann
+  Artist site (file metadata comment): https://johnbartmann.com
+
+License: Creative Commons CC0 1.0 Universal (Public Domain Dedication)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Wikimedia LicenseShortName: CC0
+Attribution required: no (Wikimedia extmetadata AttributionRequired=false)
+Commercial use: allowed under CC0
+Local copy: /workspace/jpxp-bgm/bgm/John_Bartmann_-_Nova_Serenade.ogg
+SHA-256 of downloaded ogg: 5ab04b531de68a588fa1bc018a95b7d2ef7238ab18dcd7f537f9b92627def2bf
+File size: 2898160 bytes
+
+Notes:
+- CC0 waives copyright to the extent allowed by law; the work may be used, modified, and included in commercial videos without attribution.
+- This is not a Pixabay track. Pixabay Content License tracks were considered (e.g. "Calm Background Piano Music" by Clavier-Music, https://pixabay.com/music/modern-classical-calm-background-piano-music-239267/ ) but the Pixabay site/CDN was blocked by Cloudflare from this environment, and some other Pixabay tracks are marked Content ID Registered.
+- An alternative more "corporate" track, "Inspire Action" by Yuri Megis (https://commons.wikimedia.org/wiki/File:Inspire_Action_by_Yuri_Megis.ogg), is CC BY 4.0 and would require attribution; it was not used for the sample.
+- FreePD.com, another CC0 source, is closed as of this check (https://freepd.com/ ).
